@@ -41,14 +41,14 @@ text-decoration: none;
 .nav {
     display: flex;
     justify-content: space-between;
-    margin: 10px;
     position: fixed;
-    background-color:#121E42;
-    height: 20px;
     top: 0;
     left: 0;
     width: 100%;
     z-index: 100;
+    background-color: #F59E0B;
+    height: 30px;
+    margin: 0 0 10px;
 }
 
 nav ul {
@@ -95,6 +95,7 @@ nav ul {
 .nav ul li {
     display: flex;
     align-items: center;
+    
 }
 
 .nav ul li a{
@@ -168,9 +169,6 @@ nav ul {
     justify-content: center;
 }
 
-#aboutme{
-    
-}
 
 body {
       font-family: 'Courier New', Courier, monospace;
@@ -185,6 +183,16 @@ body {
       min-height: 100vh;
     }
 
-.skills-main-container {
-   
+.skills-container{
+    margin-top:10px;
+}
+
+.skills-content {
+    width:50%;
+    height: 200px;
+   display: flex;
+}
+
+#skills{
+    width: 100%;
 }
