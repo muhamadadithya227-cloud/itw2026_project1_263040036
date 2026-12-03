@@ -1,10 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+
 
 body {
     font-family: "Roboto", sans-serif;
@@ -45,10 +41,11 @@ text-decoration: none;
     top: 0;
     left: 0;
     width: 100%;
-    z-index: 100;
+    
     background-color: #F59E0B;
-    height: 30px;
+    height: 50px;
     margin: 0 0 10px;
+    padding: 0 0 10px;
 }
 
 nav ul {
@@ -136,6 +133,7 @@ nav ul {
     width:fit-content ;
     font-weight: 400;
     font-size: 0.9rem;
+    z-index: -1;
 }
 
 .pre-title::before {
@@ -167,6 +165,8 @@ nav ul {
 .content-right {
     display: flex;
     justify-content: center;
+    
+    margin-top: auto;
 }
 
 
@@ -191,8 +191,13 @@ body {
     width:50%;
     height: 200px;
    display: flex;
+   justify-content: center;
+   margin: 0 auto ;
 }
 
+.skills-container li{
+    text-align: justify;
+}
 #skills{
     width: 100%;
 }
