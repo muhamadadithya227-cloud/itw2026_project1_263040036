@@ -23,13 +23,13 @@ text-decoration: none;
 }
 
 .main-container {
-    width: 1200px;
+    width: 100%;
     margin: 0 auto;
 }
 
-@media screen and (max-width: 1200px) {
+@media screen and (max-width: 768px) {
     .main-container{
-        width: 80%;
+        width: 50%;
     }
 }
 
@@ -82,10 +82,10 @@ nav ul {
 }
 
 .background a{
-            background-size: cover; /* Menutupi seluruh area body */
-            background-position: center; /* Posisi tengah gambar */
+            background-size: cover; 
+            background-position: center; 
             
-            margin: 0; /* Menghilangkan margin default body */
+            margin: 0; 
            background-attachment: fixed;
 }
 
@@ -124,6 +124,19 @@ nav ul {
     align-items: center;
 }
 
+#content img {
+  width: 220px;          
+  min-width: auto;        
+  aspect-ratio: 1 / 1;   
+  object-fit: cover;     
+  border-radius: 12px;   
+  display: block;
+  margin: 0 auto;        
+}
+
+.content-left{
+    min-width:auto;
+}
 .pre-title {
     text-transform: uppercase;
     letter-spacing: 0.5rem;
