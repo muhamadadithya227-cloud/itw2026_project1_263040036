@@ -37,7 +37,7 @@ text-decoration: none;
 .nav {
     display: flex;
     justify-content: space-between;
-    position: fixed;
+    position: sticky;
     top: 0;
     left: 0;
     width: 100%;
@@ -84,7 +84,6 @@ nav ul {
 .background a{
             background-size: cover; 
             background-position: center; 
-            
             margin: 0; 
            background-attachment: fixed;
 }
@@ -110,28 +109,30 @@ nav ul {
 }
 
 .burger{
-    display: none;
+    display: flex;
     z-index: 99;
     position: fixed;
     top: 33px;
     right: 35px;
 }
 
+
 #content {
-    height: 500px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+   display: flex;
     align-items: center;
+    justify-content: center;
+    flex-direction: column-reverse;
 }
 
 #content img {
-  width: 220px;          
+  width: 300px;          
   min-width: auto;        
   aspect-ratio: 1 / 1;   
   object-fit: cover;     
-  border-radius: 12px;   
-  display: block;
-  margin: 0 auto;        
+  border-radius: 50%;   
+  display: grid;
+  margin: 0 auto; 
+  justify-content: center;       
 }
 
 .content-left{
