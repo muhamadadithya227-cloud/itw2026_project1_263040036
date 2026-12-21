@@ -1,162 +1,204 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
+/* ---------- variabel warna ---------- */
+:root {
+    --sea-blue: #0b5a9e;       /* biru laut (ubah di sini kalau mau lebih gelap/terang) */
+    --accent: #F59E0B;
+}
 
+/* ---------- reset & base ---------- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px; /* judul section tidak tertutup navbar */
+}
 
 body {
-    font-family: "Roboto", sans-serif;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    color: #f8f8ff;
+    text-align: center;
+    min-height: 100vh;
+
+    /* warna dasar kalau gambar gagal dimuat */
+    background-color: var(--sea-blue);
+
+    /* urutan layer (atas -> bawah):
+       1. biru laut yang memudar ke transparan
+       2. lapisan gelap tipis supaya teks tetap terbaca
+       3. gambar anime */
+    background-image:
+        linear-gradient(to bottom,
+            var(--sea-blue) 0%,
+            rgb(11 90 158 / 85%) 25%,
+            rgb(11 90 158 / 40%) 60%,
+            rgb(11 90 158 / 0%) 100%),
+        linear-gradient(rgb(15 23 42 / 45%), rgb(15 23 42 / 45%)),
+        url(../images/bg.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 120vh, cover, cover;
+    background-position: top center, center, center;
+    background-attachment: scroll, scroll, fixed;
 }
 
-h1,h2,h3,h4,h5,h6, strong{
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+h1, h2, h3, h4, h5, h6, strong {
     color: #F8FAFC;
 }
+
 p {
     font-size: 1rem;
     line-height: 1.9rem;
 }
 
-p,label,input,textarea,li{
+p, label, input, textarea, li {
     color: rgb(252, 249, 249);
 }
 
 a {
-text-decoration: none;
+    text-decoration: none;
 }
 
+section {
+    padding: 3rem 0;
+}
+
+/* ---------- container ---------- */
 .main-container {
     width: 100%;
+    max-width: 1100px;
     margin: 0 auto;
+    padding: 0 1.25rem;
 }
 
-@media screen and (max-width: 768px) {
-    .main-container{
-        width: 50%;
-    }
+/* ---------- navbar ---------- */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: var(--accent);
 }
 
-/* logo & nav menu*/
 .nav {
     display: flex;
     justify-content: space-between;
-    position: sticky;
-    top: 0;
-    left: 0;
-    width: 100%;
-    
-    background-color: #F59E0B;
-    height: 50px;
-    margin: 0 0 10px;
-    padding: 0 0 10px;
+    align-items: center;
+    min-height: 60px;
 }
 
-nav ul {
+.logo a {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: black;
+    background-color: rgb(40, 130, 153);
+    border: 2px solid black;
+    border-radius: 50%;
+    padding: 8px;
+}
+
+.nav ul {
     list-style: none;
     display: flex;
     gap: 3rem;
+    margin: 0;
+    padding: 0;
 }
 
-.logo {
-    display: grid;
-    align-items: center;
-    font-weight: 700;
-    font-size: 2rem;
-    
-}
-
-.logo a{
-    color: black;
-    background-color: rgb(40, 130, 153);
-    border-style: solid;
-    border-radius: 100%;
-    padding: 10px;
-}
-
-.background{
-     position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: -1; 
-    align-items: center;
-    justify-content: center;
-}
-
-.background a{
-            background-size: cover; 
-            background-position: center; 
-            margin: 0; 
-           background-attachment: fixed;
-}
-
-.nav ul li {
-    display: flex;
-    align-items: center;
-    
-}
-
-.nav ul li a{
+.nav ul li a {
     color: white;
     font-size: 1.2rem;
 }
 
-.burger div {
+/* checkbox disembunyikan secara visual, tapi tetap bisa difokus keyboard */
+.nav-toggle {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* burger (label) - hanya tampil di mobile */
+.burger {
+    display: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.burger span {
+    display: block;
     width: 25px;
     height: 2px;
     background-color: black;
-    margin: 7px;
+    margin: 6px 0;
     transition: all .3s;
-    z-index: 99;
 }
 
-.burger{
+/* outline saat dipilih dengan keyboard (Tab) */
+.nav-toggle:focus-visible ~ .site-header .burger {
+    outline: 2px solid black;
+    outline-offset: 2px;
+}
+
+/* burger berubah jadi X saat checkbox tercentang */
+.nav-toggle:checked ~ .site-header .line-1 { transform: rotate(-45deg) translate(-6px, 6px); }
+.nav-toggle:checked ~ .site-header .line-2 { opacity: 0; }
+.nav-toggle:checked ~ .site-header .line-3 { transform: rotate(45deg) translate(-6px, -6px); }
+
+/* ---------- hero ---------- */
+.hero {
     display: flex;
-    z-index: 99;
-    position: fixed;
-    top: 33px;
-    right: 35px;
-}
-
-
-#content {
-   display: flex;
+    flex-direction: row;
     align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.content-left {
+    flex: 1;
+    text-align: left;
+}
+
+.content-right {
+    flex: 1;
+    display: flex;
     justify-content: center;
-    flex-direction: column-reverse;
 }
 
-#content img {
-  width: 300px;          
-  min-width: auto;        
-  aspect-ratio: 1 / 1;   
-  object-fit: cover;     
-  border-radius: 50%;   
-  display: grid;
-  margin: 0 auto; 
-  justify-content: center;       
+.content-right img {
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
 }
 
-.content-left{
-    min-width:auto;
-}
 .pre-title {
     text-transform: uppercase;
     letter-spacing: 0.5rem;
-    color: rgb(250, 249, 249);
     position: relative;
     padding-left: 40px;
-    width:fit-content ;
+    width: fit-content;
     font-weight: 400;
     font-size: 0.9rem;
-    z-index: -1;
 }
 
 .pre-title::before {
     content: "";
     width: 30px;
     height: 1px;
-    background-color: rgb(77, 73, 68);
+    background-color: rgb(250, 249, 249);
     position: absolute;
-    display: block;
     left: 0;
     top: 50%;
 }
@@ -167,51 +209,161 @@ nav ul {
     margin: 0.5rem 0 1rem;
 }
 
-.content-name span{
-    color: #F59E0B;
-    
+.content-name span {
+    color: var(--accent);
 }
 
-.content-right img {
-    width: 80%;
+/* ---------- about ---------- */
+.aboutme-content {
+    max-width: 800px;
 }
 
-.content-right {
-    display: flex;
-    justify-content: center;
-    
-    margin-top: auto;
+.aboutme-content .pre-title {
+    margin-inline: auto;
 }
 
+/* ---------- skills ---------- */
+.skills-container .pre-title {
+    margin-inline: auto;
+}
 
-body {
-      font-family: 'Courier New', Courier, monospace;
-      font-weight: bold;
-      color: #f8f8ff;
-      text-align: center;
-      background-color: #1747b9;
-      background-image: linear-gradient(to bottom, rgb(15 23 42 / 80%) 50%, rgb(15 23 42 / 40%)), url(images/bg.jpg);
-      background-size: cover;
-      background-position: center;
-      background-attachment: fixed;
-      min-height: 100vh;
-    }
+.skills-container ul {
+    padding-left: 1.25rem;
+}
 
-.skills-container{
-    margin-top:10px;
+.skills-container li {
+    text-align: justify;
+    margin-bottom: 0.75rem;
 }
 
 .skills-content {
-    width:50%;
-    height: 200px;
-   display: flex;
-   justify-content: center;
-   margin: 0 auto ;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-top: 2rem;
 }
 
-.skills-container li{
-    text-align: justify;
-}
-#skills{
+.skills-content img {
     width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* ---------- projects ---------- */
+.projects-container .pre-title {
+    margin-inline: auto;
+}
+
+.projects-container ul {
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ---------- tablet ---------- */
+@media screen and (max-width: 992px) {
+    .content-name {
+        font-size: 2.4rem;
+    }
+
+    .nav ul {
+        gap: 1.5rem;
+    }
+
+    .skills-content img {
+        height: 180px;
+    }
+}
+
+/* ---------- mobile ---------- */
+@media screen and (max-width: 768px) {
+    body {
+        /* "fixed" sering bermasalah di HP, jadi semua layer ikut scroll */
+        background-attachment: scroll, scroll, scroll;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    /* menu jadi panel yang turun dari navbar */
+    #nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--accent);
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height .3s ease;
+    }
+
+    /* menu terbuka saat checkbox tercentang */
+    .nav-toggle:checked ~ .site-header #nav-menu {
+        max-height: 300px;
+    }
+
+    .nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        padding: 0.5rem 0 1rem;
+    }
+
+    .nav ul li {
+        padding: 0.6rem 0;
+    }
+
+    /* hero: foto di atas, teks di bawah */
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .content-left {
+        text-align: center;
+    }
+
+    .content-left .pre-title {
+        margin-inline: auto;
+    }
+
+    .content-name {
+        font-size: 2rem;
+    }
+
+    .content-right img {
+        max-width: 220px;
+    }
+
+    .pre-title {
+        letter-spacing: 0.3rem;
+    }
+
+    /* sertifikat 1 kolom */
+    .skills-content {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-content img {
+        height: auto;
+        max-height: 260px;
+    }
+
+    .skills-container li {
+        text-align: left;
+    }
+}
+
+/* ---------- layar kecil ---------- */
+@media screen and (max-width: 480px) {
+    .content-name {
+        font-size: 1.7rem;
+    }
+
+    p {
+        font-size: 0.95rem;
+        line-height: 1.7rem;
+    }
 }

@@ -2,89 +2,96 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Adithya's portofolio</title>
-    <link rel="stylesheet" href="./css/style.css"/>
+    <title>Adithya's Portfolio</title>
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
 
-        <!--header-->
-<header>
-    <div class="main-container">
-        <div class="nav">
-            <div class="logo">
-                <a href="/">MAP</a>
-            </div>
-        <nav>
-            <ul>
-                <li><a href="#aboutme">About me</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-            </ul>
-        </nav>
+    <!-- checkbox untuk buka/tutup menu mobile (tanpa JavaScript).
+         Harus berada SEBELUM header agar bisa dipilih lewat CSS -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
 
-        <div class="burger">
-            <div class="line-1"></div>
-            <div class="line-2"></div>
-            <div class="line-3"></div>
+    <!-- header / navbar -->
+    <header class="site-header">
+        <div class="main-container nav">
+            <div class="logo">
+                <a href="#content">MAP</a>
             </div>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#aboutme">About me</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+            </nav>
+
+            <label for="nav-toggle" class="burger" aria-hidden="true">
+                <span class="line-1"></span>
+                <span class="line-2"></span>
+                <span class="line-3"></span>
+            </label>
         </div>
-        <section id="content">
-        <div class="content-left">
-       <h3 class="pre-title">My name is</h3> 
-       <h1 class="content-name">Muhamad <span>Adithya</span> Permana</h1>
-       <p>An Informatics Engineering Student at The Faculty of Engineering, Pasundan University</p>
-        </div>
-        <div class="content-right">
-        <img src="images/me.jpeg" alt="pictures">
+    </header>
+    <!-- end of header -->
+
+    <!-- hero -->
+    <section id="content">
+        <div class="main-container hero">
+            <div class="content-left">
+                <h3 class="pre-title">My name is</h3>
+                <h1 class="content-name">Muhamad <span>Adithya</span> Permana</h1>
+                <p>An Informatics Engineering Student at The Faculty of Engineering, Pasundan University</p>
+            </div>
+            <div class="content-right">
+                <img src="images/me.jpeg" alt="Foto Adithya">
+            </div>
         </div>
     </section>
-    </div>
-</header>
-    <!--end of header-->
 
     <section id="aboutme">
-        <div class="aboutme main-container">
-            <div class="aboutme-content">
+        <div class="main-container aboutme-content">
             <h3 class="pre-title">About Me</h3>
-            <h1 class="section-title aboutme-title> Hello Everyone "> Hello Everyone</h1>
+            <h2 class="section-title">Hello Everyone</h2>
             <h4><strong>"Fuelled by coffee, curiosity, and the Will of D(eveloper)."</strong></h4>
-            <p>My name is Muhamad Adithya Permana but people usualy call me Adit.i'm an Informatics Engineering student charting my course toward becoming an AI Engineer. Driven by curiosity and a knack for decoding complex problems, I focus on Machine Learning, Neural Networks, and intelligent automation. Much like navigating uncharted waters, I enjoy exploring raw datasets to uncover meaningful patterns and build reliable, production-ready AI models that bridge the gap between theoretical algorithms and everyday utility.
+            <p>My name is Muhamad Adithya Permana but people usually call me Adit. I'm an Informatics Engineering student charting my course toward becoming an AI Engineer. Driven by curiosity and a knack for decoding complex problems, I focus on Machine Learning, Neural Networks, and intelligent automation. Much like navigating uncharted waters, I enjoy exploring raw datasets to uncover meaningful patterns and build reliable, production-ready AI models that bridge the gap between theoretical algorithms and everyday utility.
             </p>
-            <div class="grid-3">
-                <div class="aboutme">
-                    <div class="aboutme-icon">
-                    </div>
-                </div>
-            </div>
         </div>
     </section>
-<br>
-    <section id="skills">
-        <div class="skills-container">
-            <h3 class="pre-title">Skills & Certification</h3>
 
-            <h2> <strong>Calibrating My Log Pose to Intelligent Systems</strong></h2>
-                <p>From early science olympiads to building machine learning models, here is the toolkit I bring to the crew.</p>
+    <section id="skills">
+        <div class="main-container skills-container">
+            <h3 class="pre-title">Skills &amp; Certification</h3>
+
+            <h2><strong>Calibrating My Log Pose to Intelligent Systems</strong></h2>
+            <p>From early science olympiads to building machine learning models, here is the toolkit I bring to the crew.</p>
             <ul>
                 <li>Currently navigating the vast seas of Machine Learning as a Machine Learning Staff at GDGoC UNPAS training algorithms like a navigator mastering the Log Pose to predict uncharted territories.</li>
                 <li>The Analytical Foundation: Sharpened my scientific reasoning and algorithmic problem solving early on as a National Science Olympiad (OSN) participant competing in Natural Sciences (IPA) during Elementary and Junior High School, before leveling up to Informatics at SMA Al Amanah Ciwidey.</li>
-                <li>Global Communication: Built strong cross cultural communication and teamwork skills through the English Fun Club at SMA Al Amanah Ciwidey, ensuring I can collaborate with any crew across the globe.
-                    Certified Arsenal: Completed intensive technical bootcamps at Dicoding, officially earning the Belajar Dasar AI (Basic AI) Certification unlocking the core mechanics of artificial intelligence as my foundational "Devil Fruit" power in tech</li>
+                <li>Global Communication: Built strong cross cultural communication and teamwork skills through the English Fun Club at SMA Al Amanah Ciwidey, ensuring I can collaborate with any crew across the globe.</li>
+                <li>Certified Arsenal: Completed intensive technical bootcamps at Dicoding, officially earning the Belajar Dasar AI (Basic AI) Certification unlocking the core mechanics of artificial intelligence as my foundational "Devil Fruit" power in tech.</li>
             </ul>
+
             <div class="skills-content">
-            <img src="images/sertif1.jpg" alt="Certificate 1">
-            <img src="images/sertif2.jpg" alt="Certificate 2">
-            <img src="images/sertif3.jpeg" alt="Certificate 3">
-            <div class="grid-3">
-                <div class="skills">
-                    <div class="skills-icon">
-                    </div>
-                </div>
+                <img src="images/sertif1.jpg" alt="A1-A2 English Level Certificate">
+                <img src="images/sertif2.jpg" alt="3rd Place in Sub-district Level Elementary School National Science Olimpiad (OSN) Certificate">
+                <img src="images/sertif3.jpeg" alt="Basic AI Certificate by Dicoding">
             </div>
-            </div>
-        </div>    
+        </div>
     </section>
+
+    <section id="projects">
+        <div class="main-container projects-container">
+            <h3 class="pre-title">Projects</h3>
+            <p>Here are some of the projects I've worked on:</p>
+            <ul>
+                <li>Project 1: </li>
+                <li>Project 2: </li>
+                <li>Project 3: </li>
+            </ul>
+        </div>
+    </section>
+
 </body>
 </html>
