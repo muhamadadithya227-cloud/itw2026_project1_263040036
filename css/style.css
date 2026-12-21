@@ -1,9 +1,6 @@
-/* =====================================================================
-   PORTOFOLIO - Muhamad Adithya Permana
-   Mobile-first: gaya dasar untuk HP, lalu media query untuk layar besar.
-   ===================================================================== */
 
-/* ---------- variabel (tema terang) ---------- */
+
+/* ---------- variabel ---------- */
 :root {
     --font-head: 'Space Grotesk', sans-serif;
     --font-body: 'Inter', sans-serif;
@@ -18,7 +15,7 @@
     --accent-text: #b45309;
     --focus: #1d4ed8;
 
-    /* warna hero (sama di tema terang dan gelap) */
+    /* warna hero  */
     --sea: #0b5a9e;
     --navy: #0a1f5c;
 
@@ -179,9 +176,7 @@ p {
     color: var(--navy);
 }
 
-/* =====================================================================
-   HEADER & NAVIGASI (hamburger tanpa JavaScript)
-   ===================================================================== */
+/* ===================================================================== HEADER & NAVIGASI ===================================================================== */
 .site-header {
     position: sticky;
     top: 0;
@@ -293,9 +288,7 @@ p {
     }
 }
 
-/* =====================================================================
-   HERO (biru laut memudar ke gambar latar)
-   ===================================================================== */
+
 .hero {
     padding: clamp(3rem, 8vw, 6rem) 0 clamp(4rem, 9vw, 7rem);
     color: #ffffff;
