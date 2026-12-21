@@ -8,11 +8,12 @@
 Website tentang menjelaskan diri saya, serta beberapa pencapaian saya
 ## Desain
 - Palet warna : Dominan Biru dengan sedikit warna /gold karena saya suka warna biru dan ingin bertema one piece, oleh karena itu saya menambahkan aksen orange/ gold untuk memberikan kesan harta karun
-- Font : 
+- Font : Inter dan Space Grotesk karena terlihat cocok
 ## AI Log
 | Tanggal | Tool | Untuk apa | Yang saya ambil |
 |------------|--------|----------------------|-------------------------------------|
 | 2026-11-28 | Gemini | Ide tagline | Tagline, mengembangkan kalimat untuk tagline |
 | 2026-11-28 | Gemini | Mengembangkan Teks | mengembangkan ide untuk teks minat saya |
 | 2026-11-28 | Gemini | Mengembangkan Teks | mengembangkan ide untuk teks skills agar lebih menarik |
+| 2026-12-21 | Gemini | Menjelaskan | menjelaskan cara membuat burger di tampilan mobile|
 | 2026-12-21 | Gemini | Memebrikan saran dan bantuan | membantu membuat tema gelap otomatis|
