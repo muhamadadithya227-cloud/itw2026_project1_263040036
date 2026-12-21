@@ -3,27 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Adithya's Portfolio</title>
-    <link rel="stylesheet" href="./css/style.css">
+    <title>Adithya's Portofolio</title>
+    <meta name="description" content="Portfolio of Muhamad Adithya Permana, an Informatics Engineering student at Universitas Pasundan focusing on Machine Learning and Neural Networks.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <!-- checkbox untuk buka/tutup menu mobile (tanpa JavaScript).
-         Harus berada SEBELUM header agar bisa dipilih lewat CSS -->
-    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the navigation menu">
 
-    <!-- header / navbar -->
     <header class="site-header">
-        <div class="main-container nav">
-            <div class="logo">
-                <a href="#content">MAP</a>
-            </div>
+        <div class="container nav">
+            <a href="#beranda" class="brand" aria-label="MAP, back to home">
+                <span class="brand-mark">MAP</span>
+            </a>
 
-            <nav id="nav-menu">
+            <nav id="nav-menu" aria-label="Main navigation">
                 <ul>
-                    <li><a href="#aboutme">About me</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skill">Skills</a></li>
+                    <li><a href="#project">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
 
@@ -34,64 +37,203 @@
             </label>
         </div>
     </header>
-    <!-- end of header -->
 
-    <!-- hero -->
-    <section id="content">
-        <div class="main-container hero">
-            <div class="content-left">
-                <h3 class="pre-title">My name is</h3>
-                <h1 class="content-name">Muhamad <span>Adithya</span> Permana</h1>
-                <p>An Informatics Engineering Student at The Faculty of Engineering, Pasundan University</p>
+    <main>
+
+        <!-- ===== HERO ===== -->
+        <section id="beranda" class="hero" aria-labelledby="judul-hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="eyebrow">Hello, my name is</p>
+                    <h1 id="judul-hero">Muhamad <span>Adithya</span> Permana</h1>
+                    <p class="tagline">An Informatics Engineering student setting sail toward becoming an AI Engineer.</p>
+                    <p class="lead">A student at the Faculty of Engineering, Universitas Pasundan. I explore raw data to discover patterns, then build reliable AI models.</p>
+                    <div class="hero-actions">
+                        <a href="#project" class="btn btn-primary">See The Projects</a>
+                        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <img class="hero-photo" src="img/me.jpeg" alt="Photo of Muhamad Adithya Permana">
+                </div>
             </div>
-            <div class="content-right">
-                <img src="images/me.jpeg" alt="Foto Adithya">
+        </section>
+
+        <!-- ===== ABOUT ===== -->
+        <section id="about" class="section" aria-labelledby="judul-tentang">
+            <div class="container about-grid">
+                <div class="about-head">
+                    <p class="eyebrow">About Me</p>
+                    <h2 id="judul-tentang">Hello, everyone!</h2>
+                    <blockquote class="quote" lang="en">
+                        "Fuelled by coffee, curiosity, and the Will of D(eveloper)."
+                    </blockquote>
+                </div>
+
+                <div class="about-body">
+                    <p>My name is Muhamad Adithya Permana, but people usually call me Adit. I am an Informatics Engineering student paving my way toward a career as an AI Engineer. I am curious about how things work and enjoy untangling complex problems, with a focus on Machine Learning, Neural Networks, and intelligent automation.</p>
+                    <p>Like sailing uncharted seas, I love exploring raw datasets to find meaningful patterns. My goal is to build reliable, production-ready AI models that bridge the gap between algorithmic theory and everyday usefulness.</p>
+
+                    <dl class="facts">
+                        <div>
+                            <dt>University</dt>
+                            <dd>Universitas Pasundan</dd>
+                        </div>
+                        <div>
+                            <dt>Study program</dt>
+                            <dd>Informatics Engineering</dd>
+                        </div>
+                        <div>
+                            <dt>Focus</dt>
+                            <dd>Machine Learning</dd>
+                        </div>
+                        <div>
+                            <dt>Goal</dt>
+                            <dd>AI Engineer</dd>
+                        </div>
+                    </dl>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="aboutme">
-        <div class="main-container aboutme-content">
-            <h3 class="pre-title">About Me</h3>
-            <h2 class="section-title">Hello Everyone</h2>
-            <h4><strong>"Fuelled by coffee, curiosity, and the Will of D(eveloper)."</strong></h4>
-            <p>My name is Muhamad Adithya Permana but people usually call me Adit. I'm an Informatics Engineering student charting my course toward becoming an AI Engineer. Driven by curiosity and a knack for decoding complex problems, I focus on Machine Learning, Neural Networks, and intelligent automation. Much like navigating uncharted waters, I enjoy exploring raw datasets to uncover meaningful patterns and build reliable, production-ready AI models that bridge the gap between theoretical algorithms and everyday utility.
-            </p>
-        </div>
-    </section>
+        <!-- ===== SKILLS & CERTIFICATES ===== -->
+        <section id="skill" class="section section-alt" aria-labelledby="judul-keahlian">
+            <div class="container">
+                <header class="section-head">
+                    <p class="eyebrow">Skills &amp; Certificates</p>
+                    <h2 id="judul-keahlian">From science olympiads to machine learning models</h2>
+                    <p>The toolkit I bring to teamwork, from analytical foundations to AI certification.</p>
+                </header>
 
-    <section id="skills">
-        <div class="main-container skills-container">
-            <h3 class="pre-title">Skills &amp; Certification</h3>
+                <ul class="chips">
+                    <li>Machine Learning</li>
+                    <li>Neural Networks</li>
+                    <li>Data Exploration</li>
+                    <li>Intelligent Automation</li>
+                    <li>Algorithmic Problem Solving</li>
+                </ul>
 
-            <h2><strong>Calibrating My Log Pose to Intelligent Systems</strong></h2>
-            <p>From early science olympiads to building machine learning models, here is the toolkit I bring to the crew.</p>
-            <ul>
-                <li>Currently navigating the vast seas of Machine Learning as a Machine Learning Staff at GDGoC UNPAS training algorithms like a navigator mastering the Log Pose to predict uncharted territories.</li>
-                <li>The Analytical Foundation: Sharpened my scientific reasoning and algorithmic problem solving early on as a National Science Olympiad (OSN) participant competing in Natural Sciences (IPA) during Elementary and Junior High School, before leveling up to Informatics at SMA Al Amanah Ciwidey.</li>
-                <li>Global Communication: Built strong cross cultural communication and teamwork skills through the English Fun Club at SMA Al Amanah Ciwidey, ensuring I can collaborate with any crew across the globe.</li>
-                <li>Certified Arsenal: Completed intensive technical bootcamps at Dicoding, officially earning the Belajar Dasar AI (Basic AI) Certification unlocking the core mechanics of artificial intelligence as my foundational "Devil Fruit" power in tech.</li>
-            </ul>
+                <div class="card-grid">
+                    <article class="card">
+                        <h3>Machine Learning Staff</h3>
+                        <p class="card-meta">GDGoC UNPAS</p>
+                        <p>Currently training algorithms and learning how to predict the unseen.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Analytical Foundation</h3>
+                        <p class="card-meta">National Science Olympiad (OSN)</p>
+                        <p>Competed in the OSN Natural Science category in elementary and junior high school, which sharpened my scientific reasoning. Then I leveled up to Informatics at SMA Al Amanah Ciwidey.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Global Communication</h3>
+                        <p class="card-meta">English Fun Club, SMA Al Amanah Ciwidey</p>
+                        <p>Built cross-cultural communication and teamwork skills to be ready to collaborate with anyone.</p>
+                    </article>
+                    <article class="card">
+                        <h3>AI Fundamentals</h3>
+                        <p class="card-meta">Dicoding, Learn the Basics of AI</p>
+                        <p>Completed an intensive course and earned a certificate as a foundation for understanding the core mechanics of artificial intelligence.</p>
+                    </article>
+                </div>
 
-            <div class="skills-content">
-                <img src="images/sertif1.jpg" alt="A1-A2 English Level Certificate">
-                <img src="images/sertif2.jpg" alt="3rd Place in Sub-district Level Elementary School National Science Olimpiad (OSN) Certificate">
-                <img src="images/sertif3.jpeg" alt="Basic AI Certificate by Dicoding">
+                <h3 class="subhead">Certificates</h3>
+                <div class="cert-grid">
+                    <figure>
+                        <img src="img/sertif1.jpg" alt="English language ability certificate, level A1-A2">
+                        <figcaption>English Language Ability Level A1-A2</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/sertif2.jpg" alt="Third place certificate, regional OSN Natural Science, elementary school level">
+                        <figcaption>3rd Place OSN Natural Science Sub-Regional (Elementary School)</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/sertif_dicoding.jpeg" alt="Basic AI certificate from Dicoding">
+                        <figcaption>Basic AI Certification by Dicoding</figcaption>
+                    </figure>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="projects">
-        <div class="main-container projects-container">
-            <h3 class="pre-title">Projects</h3>
-            <p>Here are some of the projects I've worked on:</p>
-            <ul>
-                <li>Project 1: </li>
-                <li>Project 2: </li>
-                <li>Project 3: </li>
-            </ul>
+        <!-- ===== PROJECTS ===== -->
+        <section id="project" class="section" aria-labelledby="judul-proyek">
+            <div class="container">
+                <header class="section-head">
+                    <p class="eyebrow">Projects</p>
+                    <h2 id="judul-proyek">Here are all my projects</h2>
+                </header>
+
+                <div class="project-grid">
+                    <article class="card project">
+                        <img class="project-img" src="img/project-1.jpg" alt="Preview of project 1">
+                        <div class="project-body">
+                            <h3>Project 1</h3>
+                            <p></p>
+                            <a href="#" class="project-link">See The Project</a>
+                        </div>
+                    </article>
+
+                    <article class="card project">
+                        <img class="project-img" src="img/project-2.jpg" alt="Preview of project 2">
+                        <div class="project-body">
+                            <h3>Project 2</h3>
+                            <p></p>
+                            <a href="#" class="project-link">See The Project</a>
+                        </div>
+                    </article>
+
+                    <article class="card project">
+                        <img class="project-img" src="img/project-3.jpg" alt="Preview of project 3">
+                        <div class="project-body">
+                            <h3>Project 3</h3>
+                            <p></p>
+                            <a href="#" class="project-link">See The Project</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section id="contact" class="section section-alt" aria-labelledby="judul-kontak">
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <p class="eyebrow">Contact</p>
+                    <h2 id="judul-kontak">Let's Collaborate</h2>
+                    <p>Have questions, collaboration ideas, or just want to say hello? Send a message through this form or reach out to me directly.</p>
+
+                    <ul class="contact-links">
+                        <li><span>Email</span> <a href="mailto:muhamadadithya227@gmail.com">muhamadadithya227@gmail.com</a></li>
+                        <li><span>GitHub</span> <a href="https://github.com/muhamadadithya227-cloud">github.com/ya227-cloud</a></li>
+                    </ul>
+                </div>
+
+
+                <form class="contact-form" action="https://formspree.io/f/GANTI_ID_FORM" method="post">
+                    <div class="field">
+                        <label for="nama">Name</label>
+                        <input type="text" id="nama" name="nama" required autocomplete="name" placeholder="Your full name">
+                    </div>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required autocomplete="email" placeholder="your@email.com">
+                    </div>
+                    <div class="field">
+                        <label for="pesan">Message</label>
+                        <textarea id="pesan" name="pesan" rows="5" required placeholder="Write your message here"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Muhamad Adithya Permana. Built with HTML and CSS.</p>
+            <p class="footer-credit">Fonts: Inter and Space Grotesk (Google Fonts).</p>
         </div>
-    </section>
+    </footer>
 
 </body>
 </html>
