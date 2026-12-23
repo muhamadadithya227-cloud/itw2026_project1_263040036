@@ -2,12 +2,13 @@
 # Nama Website: Adithya's Portofolio
 - Nama : Muhamad Adithya Permana
 - NIM : 263040036
-- Kelas : A
+- Kelas : A 
 - Live : https://muhamadadithya227-cloud.github.io/itw2026_project1_263040036/
 ## Deskripsi
 Website tentang menjelaskan diri saya, serta beberapa pencapaian saya
 ## Desain
-- Palet warna : Dominan Biru dengan sedikit warna /gold karena saya suka warna biru dan ingin bertema one piece, oleh karena itu saya menambahkan aksen orange/ gold untuk memberikan kesan harta karun
+- Palet warna : Dominan Biru dengan sedikit warna orange/gold karena saya suka warna biru dan ingin bertema one piece, oleh karena itu saya menambahkan aksen orange/ gold untuk memberikan kesan harta karun(tema gelap)
+dan dominan putih di light mode tapi tetap mempertahankan warna biru dan orange di beberapa elemen
 - Font : Inter dan Space Grotesk karena terlihat cocok
 ## AI Log
 | Tanggal | Tool | Untuk apa | Yang saya ambil |
