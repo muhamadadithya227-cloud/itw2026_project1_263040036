@@ -1,6 +1,6 @@
 
 
-/* ---------- variabel ---------- */
+/* light mode */
 :root {
     --font-head: 'Space Grotesk', sans-serif;
     --font-body: 'Inter', sans-serif;
@@ -25,7 +25,7 @@
     --t-med: 300ms;
 }
 
-/* ---------- tema gelap otomatis ---------- */
+/* tema gelap otomatis */
 @media (prefers-color-scheme: dark) {
     :root {
         --bg: #0b1220;
@@ -39,7 +39,7 @@
     }
 }
 
-/* ---------- reset & base ---------- */
+/* reset & base */
 *,
 *::before,
 *::after {
@@ -134,7 +134,7 @@ p {
     margin: 3rem 0 1.25rem;
 }
 
-/* ---------- tombol ---------- */
+/* tombol */
 .btn {
     display: inline-block;
     padding: 0.8rem 1.6rem;
@@ -176,7 +176,7 @@ p {
     color: var(--navy);
 }
 
-/* ===================================================================== HEADER & NAVIGASI ===================================================================== */
+/* HEADER & NAVIGASI */
 .site-header {
     position: sticky;
     top: 0;
@@ -382,9 +382,7 @@ p {
 .hero-text > :nth-child(4) { animation-delay: 0.4s; }
 .hero-text > :nth-child(5) { animation-delay: 0.5s; }
 
-/* =====================================================================
-   TENTANG
-   ===================================================================== */
+/* TENTANG */
 .about-grid {
     display: grid;
     gap: 2rem;
@@ -430,9 +428,7 @@ p {
     color: var(--heading);
 }
 
-/* =====================================================================
-   KEAHLIAN
-   ===================================================================== */
+/* KEAHLIAN */
 .chips {
     display: flex;
     flex-wrap: wrap;
@@ -516,9 +512,7 @@ p {
     color: var(--muted);
 }
 
-/* =====================================================================
-   PROYEK
-   ===================================================================== */
+/*  PROYEK */
 .project-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
@@ -561,9 +555,7 @@ p {
     text-decoration: underline;
 }
 
-/* =====================================================================
-   KONTAK
-   ===================================================================== */
+/* KONTAK */
 .contact-grid {
     display: grid;
     gap: 2.5rem;
@@ -647,9 +639,7 @@ p {
     justify-self: start;
 }
 
-/* =====================================================================
-   FOOTER
-   ===================================================================== */
+/* FOOTER */
 .site-footer {
     padding: 2rem 0;
     text-align: center;
@@ -662,13 +652,8 @@ p {
     font-size: 0.9rem;
 }
 
-.footer-credit {
-    opacity: 0.8;
-}
 
-/* =====================================================================
-   TABLET (768px ke atas)
-   ===================================================================== */
+/* TABLET (768px ke atas) */
 @media (min-width: 768px) {
     .burger {
         display: none;
@@ -727,9 +712,7 @@ p {
     }
 }
 
-/* =====================================================================
-   DESKTOP (1100px ke atas)
-   ===================================================================== */
+/* DESKTOP (1100px ke atas)  */
 @media (min-width: 1100px) {
     .hero-photo {
         width: 340px;
@@ -737,21 +720,5 @@ p {
 
     .card-grid {
         gap: 1.75rem;
-    }
-}
-
-/* =====================================================================
-   PENGGUNA YANG MEMILIH GERAK DIKURANGI
-   ===================================================================== */
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        animation: none !important;
-        transition: none !important;
     }
 }
